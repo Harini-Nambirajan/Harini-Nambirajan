@@ -8,9 +8,9 @@ Electronics and Communication Engineering Student | Full Stack & Embedded System
 </p>
 
 ## 📌 About Me
-I'm a final-year **Electronics and Communication Engineering** student at Rajalakshmi Engineering College[cite: 1]. I bridge the gap between hardware and software, with strong foundations in **Data Structures & Algorithms, Object-Oriented Programming, and Backend Development**[cite: 1]. 
+I'm a final-year **Electronics and Communication Engineering** student at Rajalakshmi Engineering College. I bridge the gap between hardware and software, with strong foundations in **Data Structures & Algorithms, Object-Oriented Programming, and Backend Development**. 
 
-* 🔭 I have practical experience developing full-stack web applications, RESTful APIs, AI-powered computer vision solutions, and industrial automation systems[cite: 1].
+* 🔭 I have practical experience developing full-stack web applications, RESTful APIs, AI-powered computer vision solutions, and industrial automation systems.
 * 🌱 Currently deep-diving into **System Design Fundamentals, Advanced Backend Architecture**, and prepping for future milestones like **GATE 2027**.
 * ⚡ Fun Fact: I serve as the **Design Head** for our college's SEDS (Students for the Exploration and Development of Space) chapter!
 
@@ -36,31 +36,31 @@ I'm a final-year **Electronics and Communication Engineering** student at Rajala
 <img src="https://skillicons.dev/icons?i=java,py,c,js,html,css,react,nodejs,express,django,mysql,mongodb,postgres,firebase,snowflake,git,linux,arduino,raspberrypi,vscode,postman"/>
 </p>
 
-> **Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems (DBMS), API Design, System Design Fundamentals, Industrial Automation Systems[cite: 1].
+> **Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems (DBMS), API Design, System Design Fundamentals, Industrial Automation Systems.
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🤖 HR & IT Support Chatbot
-An enterprise-geared internal automation assistant developed for a Public Sector Organization[cite: 1].
-* **Tech Stack:** Python, NLP, LangChain, Vector DB, 2FA, Cloud Deployment[cite: 1].
+An enterprise-geared internal automation assistant developed for a Public Sector Organization.
+* **Tech Stack:** Python, NLP, LangChain, Vector DB, 2FA, Cloud Deployment.
 * **Key Features:** Implemented document ingestion with retrieval-based QA via vector search and integrated secure Two-Factor Authentication[cite: 1].
 
 ### 👁 Industrial Accident Detection & Emergency Response System
-An AI-powered safety monitoring pipeline built to process real-time workplace feeds[cite: 1].
-* **Tech Stack:** Computer Vision, Python, CCTV Video Analytics, Backend Development, Databases[cite: 1].
-* **Key Features:** Real-time frame analysis, hazard risk scoring, and automated alert triggering to emergency coordinators[cite: 1].
+An AI-powered safety monitoring pipeline built to process real-time workplace feeds.
+* **Tech Stack:** Computer Vision, Python, CCTV Video Analytics, Backend Development, Databases.
+**Key Features:** Real-time frame analysis, hazard risk scoring, and automated alert triggering to emergency coordinators.
 
 ### 🗳 Digital Voting System using Blockchain & Arduino
-A secure physical-to-digital voting prototype ensuring transparent and immutable polling records[cite: 1].
-* **Tech Stack:** Blockchain, Arduino UNO, Biometric Sensors, Python, Image Processing[cite: 1].
-* **Key Features:** Biometric voter verification logic paired with custom anti-tampering hardware-software communication protocols[cite: 1].
+A secure physical-to-digital voting prototype ensuring transparent and immutable polling records.
+* **Tech Stack:** Blockchain, Arduino UNO, Biometric Sensors, Python, Image Processing.
+* **Key Features:** Biometric voter verification logic paired with custom anti-tampering hardware-software communication protocols.
 
 ### 💳 Expense Tracker & Budget Management System
-A fully operational personal finance monitoring software dashboard[cite: 1].
-* **Tech Stack:** React.js, Node.js, Express.js, MongoDB[cite: 1].
-* **Key Features:** Dynamic data visualization for continuous expenditure tracking alongside custom secure user authentication REST APIs[cite: 1].
+A fully operational personal finance monitoring software dashboard.
+* **Tech Stack:** React.js, Node.js, Express.js, MongoDB.
+* **Key Features:** Dynamic data visualization for continuous expenditure tracking alongside custom secure user authentication REST APIs.
 
 ---
 
@@ -77,12 +77,12 @@ A fully operational personal finance monitoring software dashboard[cite: 1].
 ---
 
 ## 🏆 Certifications & Achievements
-* ❄ **SnowPro Associate** – Snowflake Cloud Data Platform[cite: 1]
-* 🧠 **Full Stack Development with AI** – Edunet Foundation & EY[cite: 1]
-* 🏭 **Embedded IoT & Industrial Automation** – Level 1 & 2 (TARAS Systems)[cite: 1]
-* 🥇 **Best Presentation Award** – Design-a-thon[cite: 1]
-* 🥉 **3rd Prize** – National Paper Presentation[cite: 1]
-* 🏁 **Finalist** – CMR Hackfest 3.0 National-Level Hackathon[cite: 1]
+* ❄ **SnowPro Associate** – Snowflake Cloud Data Platform
+* 🧠 **Full Stack Development with AI** – Edunet Foundation & EY
+* 🏭 **Embedded IoT & Industrial Automation** – Level 1 & 2 (TARAS Systems)
+* 🥇 **Best Presentation Award** – Design-a-thon
+* 🥉 **3rd Prize** – National Paper Presentation
+* 🏁 **Finalist** – CMR Hackfest 3.0 National-Level Hackathon
 
 ---
 
@@ -90,7 +90,7 @@ A fully operational personal finance monitoring software dashboard[cite: 1].
 * 🛠 **Currently Working On:** Refining scalable system designs and full-stack API optimization frameworks.
 * 📚 **Currently Learning:** Advanced Cloud Architectures, QNX RTOS systems, and German language metrics.
 * 💡 **Favorite Quote:** 
-> *"Code is like humor. When you have to explain it, it's bad."* — Cory House[cite: 1]
+> *"Code is like humor. When you have to explain it, it's bad."* — Cory House.
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=Harini-Nambirajan&label=Profile+Views&color=0e75b6&style=flat"/>
